@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+*.db
+*.h5
+*.pt
+.idea/
